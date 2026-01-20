@@ -1,0 +1,41 @@
+body {
+    background: url('file:///storage/emulated/0/Android/data/com.teejay.trebedit/files/TrebEdit user files/movie tv/movie-9pvmdtvz4cb0xl37.jpg') no-repeat ;
+    background-position: center;
+    background-color:#000000;
+    background-size:cover;
+    background-attachment: fixed ;
+    transfrom:skew Y(20deg);
+    
+    
+}
+h1{
+    color:#ffffff;
+} 
+input {  display :flex ;
+    justify-content: column ;
+    align-items: centre ;
+    position : centre ;
+    padding: 8px;
+    border-radius:8px;
+   
+}div{
+   backdrop-filter:blur(6px);
+    padding: 20px;
+    margin: 50px;
+    height: 300px;
+    
+    border-radius:30px ;
+}
+marquee{
+    color:#ffffff;
+}#head{
+    font-size:30px;
+    color:#ffffff;
+    text-decoration-style:wavy ;
+    font-weight:20%;
+}button{
+    padding: 10px;
+    margin: 0%;
+    border-radius: 5px;
+    width: 150px;
+}
